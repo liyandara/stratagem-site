@@ -216,3 +216,16 @@ img.flag{width:24px;height:18px;border-radius:3px;box-shadow:0 0 0 1px rgba(255,
 .bchips li:has(a){cursor:pointer;transition:background .2s,color .2s}
 .bchips li:has(a):hover{background:var(--ink);color:#fff;border-color:var(--ink)}
 .bchips li:nth-child(3n+1):has(a):hover{background:var(--red);color:#fff;border-color:var(--red)}
+.brandband{background:#f3f4f6;border-bottom:0;padding:30px 0 26px}
+.marquee{margin-top:16px;display:flex;flex-direction:column;gap:10px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}
+.mrow{overflow:hidden}
+.mtrack{display:flex;gap:10px;width:max-content;animation:mq 70s linear infinite}
+.mrow.r2 .mtrack{animation-direction:reverse;animation-duration:80s}
+.mrow.r3 .mtrack{animation-duration:65s}
+.marquee:hover .mtrack{animation-play-state:paused}
+@keyframes mq{from{transform:translateX(0)}to{transform:translateX(calc(-50% - 5px))}}
+.bx{flex:none;display:flex;align-items:center;height:44px;padding:0 20px;background:#fff;border:1px solid #e3e5e8;border-radius:10px;font-weight:600;font-size:14px;color:var(--ink);text-decoration:none;white-space:nowrap;transition:border-color .2s,color .2s,box-shadow .2s}
+.bx:nth-child(4n+1){color:var(--red)}
+.bx:hover{border-color:var(--red);color:var(--red);box-shadow:0 6px 16px -8px rgba(215,25,32,.45)}
+@media (max-width:640px){.brandband{padding:22px 0 18px}.marquee{gap:8px;margin-top:12px}.mtrack{gap:8px}.bx{height:38px;padding:0 14px;font-size:12.5px;border-radius:8px}@keyframes mq{from{transform:translateX(0)}to{transform:translateX(calc(-50% - 4px))}}}
+@media (prefers-reduced-motion:reduce){.mtrack{animation-duration:200s}}
