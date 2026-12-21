@@ -174,3 +174,4 @@ section p.just,.unit p.just{text-align:justify !important;text-align-last:left !
 section p.bal,.unit p.bal{text-align:left !important;text-wrap:balance}
 
 section p.full,.unit p.full,section p.just,.unit p.just{text-wrap:wrap !important}
+.brandcard{padding:22px 20px}.brandcard h4{white-space:nowrap;text-wrap:nowrap;letter-spacing:-.01em;overflow:hidden}
