@@ -251,3 +251,14 @@ img.flag{width:24px;height:18px;border-radius:3px;box-shadow:0 0 0 1px rgba(255,
 @media (max-width:1000px){.brandline .bchips li{flex-basis:calc((100% - 20px)/3)}}
 @media (max-width:640px){.brandline .bchips li{flex-basis:calc((100% - 8px)/2)}}
 .others a{justify-content:center;text-align:center}
+.bx,.brandline .bchips li,.others a,.node,.chips span{white-space:nowrap;overflow:hidden;text-overflow:clip}
+.brandline .bchips li a{white-space:nowrap}
+.others{grid-template-columns:repeat(5,minmax(0,1fr))}
+.brandline .bchips li{min-width:0}
+@media (max-width:1000px){.others{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (max-width:640px){.others{grid-template-columns:repeat(2,minmax(0,1fr))}.others a{min-height:48px;font-size:13px}}
+.nodes{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+.node{display:flex;align-items:center;gap:10px;text-align:left;padding:11px 14px;font-size:13px}
+.node svg{margin:0;width:20px;height:20px;flex:none}
+.others{grid-template-columns:repeat(3,minmax(0,1fr))}
+@media (max-width:640px){.others{grid-template-columns:repeat(2,minmax(0,1fr))}.node{padding:10px 10px;gap:7px;font-size:12.5px}.node svg{width:17px;height:17px}.tree{padding:20px 12px}.nodes{gap:7px}}
