@@ -262,3 +262,9 @@ img.flag{width:24px;height:18px;border-radius:3px;box-shadow:0 0 0 1px rgba(255,
 .node svg{margin:0;width:20px;height:20px;flex:none}
 .others{grid-template-columns:repeat(3,minmax(0,1fr))}
 @media (max-width:640px){.others{grid-template-columns:repeat(2,minmax(0,1fr))}.node{padding:10px 10px;gap:7px;font-size:12.5px}.node svg{width:17px;height:17px}.tree{padding:20px 12px}.nodes{gap:7px}}
+.contact-box>*{min-width:0}
+.contact-box strong,.contact-box div{min-width:0}
+.contact-box .nw{display:block;white-space:nowrap;overflow:hidden}
+.fmeta{display:flex;flex-direction:column;gap:6px;max-width:100%;min-width:0}
+.fmeta .fl{display:block;white-space:nowrap;overflow:hidden}
+footer .wrap>div{max-width:100%}
