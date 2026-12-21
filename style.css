@@ -229,3 +229,12 @@ img.flag{width:24px;height:18px;border-radius:3px;box-shadow:0 0 0 1px rgba(255,
 .bx:hover{border-color:var(--red);color:var(--red);box-shadow:0 6px 16px -8px rgba(215,25,32,.45)}
 @media (max-width:640px){.brandband{padding:22px 0 18px}.marquee{gap:8px;margin-top:12px}.mtrack{gap:8px}.bx{height:38px;padding:0 14px;font-size:12.5px;border-radius:8px}@keyframes mq{from{transform:translateX(0)}to{transform:translateX(calc(-50% - 4px))}}}
 @media (prefers-reduced-motion:reduce){.mtrack{animation-duration:200s}}
+.bx:nth-child(4n+1){color:var(--ink)}
+.mrow.r4 .mtrack{animation-direction:reverse;animation-duration:75s}
+.tree .root{background:#fff;color:var(--ink);border:1px solid var(--line);box-shadow:0 10px 24px -14px rgba(18,18,18,.25)}
+.tree .root .mark polygon:last-child{fill:#111}
+.bases{flex-wrap:nowrap}
+.bases span{white-space:nowrap}
+@media (max-width:640px){.bases{gap:14px;font-size:min(13px,3.3vw)}.bases i{font-size:min(10px,2.5vw);padding:3px 6px;margin-right:6px;letter-spacing:.1em}}
+@media (max-width:640px){.bases{gap:10px;font-size:min(13px,3.25vw)}.bases i{font-size:min(10px,2.45vw);padding:3px 5px;margin-right:5px;letter-spacing:.08em}}
+@media (max-width:640px){.bases{gap:8px;font-size:min(13px,2.95vw)}.bases i{font-size:min(10px,2.25vw)}}
