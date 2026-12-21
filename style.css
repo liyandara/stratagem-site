@@ -201,3 +201,18 @@ section p.full,.unit p.full,section p.just,.unit p.just{text-wrap:wrap !importan
 .flag.thf{background:linear-gradient(180deg,#A51931 0 17%,#F4F5F8 17% 33%,#2D2A4A 33% 67%,#F4F5F8 67% 83%,#A51931 83%)}
 .cards .nw{display:block;white-space:nowrap;overflow:hidden}
 .brandband .bchips{max-width:1080px;margin-left:auto;margin-right:auto;gap:7px}.brandband .bchips li{font-size:12.5px;padding:5px 12px}
+.showcase{padding:28px 0 0}
+.showcase .carousel{aspect-ratio:16/9;border-radius:22px}
+.showcase .carousel img{transition:transform 3s linear}
+.showcase .carousel .bar i.run{transition:width 3s linear}
+.showcase .carousel .cap{padding:120px 34px 34px}
+.showcase .carousel .cap b{font-size:clamp(20px,2.4vw,30px)}
+.showcase .carousel .cap small{font-size:clamp(13px,1.2vw,16px)}
+@media (min-width:1001px){.showcase+.hero{min-height:0;padding:72px 0 76px}}
+@media (max-width:1000px){.showcase{padding-top:16px}.showcase .carousel{border-radius:16px}.showcase .carousel .cap{padding:60px 18px 18px}.showcase+.hero{padding-top:36px}}
+@media (max-width:640px){.showcase .carousel .cap{padding:40px 14px 14px}.showcase .carousel .cap em{margin-bottom:6px}.showcase .carousel .cap b{font-size:16px}.showcase .carousel .cap small{display:none}.showcase .carousel .dots{right:10px;top:10px}}
+img.flag{width:24px;height:18px;border-radius:3px;box-shadow:0 0 0 1px rgba(255,255,255,.7);object-fit:cover;background:none}
+.bchips li a{color:inherit;text-decoration:none;display:block;margin:-5px -12px;padding:5px 12px;border-radius:999px}
+.bchips li:has(a){cursor:pointer;transition:background .2s,color .2s}
+.bchips li:has(a):hover{background:var(--ink);color:#fff;border-color:var(--ink)}
+.bchips li:nth-child(3n+1):has(a):hover{background:var(--red);color:#fff;border-color:var(--red)}
