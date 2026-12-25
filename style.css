@@ -316,3 +316,10 @@ footer a:focus-visible,.steps a:focus-visible,.carousel button:focus-visible{out
 @media (max-width:1000px){.brands{grid-template-columns:1fr 1fr}.brands>*,.brands>:nth-child(n+4){grid-column:auto}.brands>:last-child:nth-child(odd){grid-column:1/-1}}
 @media (max-width:640px){.brands{grid-template-columns:1fr}}
 .subs>.ask:last-child:nth-child(7){grid-column:1/-1}
+#about,.line{scroll-margin-top:100px}
+.brandband .wrap{position:relative}.mpause{position:absolute;right:32px;top:-6px;width:28px;height:28px;border:0;border-radius:50%;background:#e3e5e8;display:grid;place-items:center;cursor:pointer;padding:0}
+.mpause svg{width:11px;height:11px;fill:var(--ink)}.mpause .pl,.mpause.off .pa{display:none}.mpause.off .pl{display:block}
+.marquee.still .mtrack{animation-play-state:paused}
+@media (max-width:640px){.mpause{right:20px}}
+@media (prefers-reduced-motion:reduce){.mpause{display:none}}
+.subcard .go{display:inline-block;margin-top:10px;font-weight:600;font-size:14px}.subcard a.go:hover{color:var(--red)}
