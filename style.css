@@ -278,3 +278,8 @@ footer .wrap>div{max-width:100%}
 .head-row h2{font-size:clamp(28px,2.9vw,36px)}
 @media (max-width:640px){.head-row h2{font-size:26px}h2 br.dk{display:none}}
 .track .writeup{max-width:none}
+
+/* business unit card titles: always one line, same size on all ten cards */
+.unit .tx{container-type:inline-size}
+.unit .top{gap:clamp(9px,3cqi,14px)}
+.unit h3{white-space:nowrap;text-wrap:nowrap;letter-spacing:-.02em;font-size:min(19px,4.4vw);font-size:min(19px,calc((100cqi - 54px)/15.7))}
