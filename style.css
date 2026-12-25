@@ -283,3 +283,7 @@ footer .wrap>div{max-width:100%}
 .unit .tx{container-type:inline-size}
 .unit .top{gap:clamp(9px,3cqi,14px)}
 .unit h3{white-space:nowrap;text-wrap:nowrap;letter-spacing:-.02em;font-size:min(19px,4.4vw);font-size:min(19px,calc((100cqi - 54px)/15.7))}
+
+/* page not found, and old addresses that have moved */
+.moved{min-height:52vh;display:flex;align-items:center}.moved .wrap{width:100%}.moved h1{font-weight:600;font-size:clamp(28px,4vw,46px);line-height:1.15;margin:12px 0 14px}
+.brandband{scroll-margin-top:80px}
