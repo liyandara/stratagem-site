@@ -283,3 +283,44 @@ footer .wrap>div{max-width:100%}
 .unit .tx{container-type:inline-size}
 .unit .top{gap:clamp(9px,3cqi,14px)}
 .unit h3{white-space:nowrap;text-wrap:nowrap;letter-spacing:-.02em;font-size:min(19px,4.4vw);font-size:min(19px,calc((100cqi - 54px)/15.7))}
+
+/* page not found, and old addresses that have moved */
+.moved{min-height:max(52vh,calc(100vh - 230px));display:flex;align-items:center}.moved .wrap{width:100%}.moved h1{font-weight:600;font-size:clamp(28px,4vw,46px);line-height:1.15;margin:12px 0 14px}
+.brandband{scroll-margin-top:80px}
+
+/* accessibility and phone reading */
+.skip{position:absolute;left:12px;top:-60px;z-index:100;background:var(--ink);color:#fff;padding:12px 18px;border-radius:8px;font-weight:600;font-size:14px}.skip:focus{top:12px}
+a:focus-visible,button:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+footer a:focus-visible,.steps a:focus-visible,.carousel button:focus-visible{outline-color:#fff}
+.carousel .slide:focus-visible{outline-offset:-5px;outline-color:#fff}
+.brandcard h3{font-size:18px;font-weight:600;margin:8px 0 6px;white-space:nowrap;text-wrap:nowrap;letter-spacing:-.01em;overflow:hidden}
+.plat h3{font-size:19px;font-weight:600;margin:8px 0 8px}
+.carousel .dots,.showcase .carousel .dots{gap:0;align-items:center;right:12px;top:8px}
+.carousel .dot,.carousel .dot.on{width:24px;height:24px;background:none;display:grid;place-items:center}
+.carousel .dot:before{content:"";width:8px;height:8px;border-radius:4px;background:rgba(255,255,255,.6);transition:width .3s,background .3s}
+.carousel .dot.on:before{width:20px;background:#fff}
+.carousel .pause{width:26px;height:26px;margin-left:4px;border:0;border-radius:50%;background:rgba(18,18,18,.55);display:grid;place-items:center;cursor:pointer;padding:0}
+.carousel .pause svg{width:12px;height:12px;fill:#fff}.carousel .pause .pl,.carousel .pause.off .pa{display:none}.carousel .pause.off .pl{display:block}
+.carousel .bar i.hold{transition:none!important;width:0}
+.marquee:focus-within .mtrack{animation-play-state:paused}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.mtrack{animation:none!important}.mrow{overflow-x:auto}.reveal{transition:none}.node{animation-duration:.01s}}
+@media (max-width:640px){
+.others a{white-space:normal;text-wrap:balance;font-size:12.5px;line-height:1.35}
+.bases{flex-wrap:wrap;gap:8px 16px;font-size:13px}.bases i{font-size:10px}
+.city em{font-size:10px}
+.showcase .carousel .dots{right:2px;top:4px}
+}
+
+/* five group brands: three cards, then two wider ones */
+.brands{grid-template-columns:repeat(6,1fr)}.brands>*{grid-column:span 2}.brands>:nth-child(n+4){grid-column:span 3}
+@media (max-width:1000px){.brands{grid-template-columns:1fr 1fr}.brands>*,.brands>:nth-child(n+4){grid-column:auto}.brands>:last-child:nth-child(odd){grid-column:1/-1}}
+@media (max-width:640px){.brands{grid-template-columns:1fr}}
+.subs>.ask:last-child:nth-child(7){grid-column:1/-1}
+#about,.line{scroll-margin-top:100px}
+.brandband .wrap{position:relative}.mpause{position:absolute;right:32px;top:-6px;width:28px;height:28px;border:0;border-radius:50%;background:#e3e5e8;display:grid;place-items:center;cursor:pointer;padding:0}
+.mpause svg{width:11px;height:11px;fill:var(--ink)}.mpause .pl,.mpause.off .pa{display:none}.mpause.off .pl{display:block}
+.marquee.still .mtrack{animation-play-state:paused}
+@media (max-width:640px){.mpause{right:20px}}
+@media (prefers-reduced-motion:reduce){.mpause{display:none}}
+.subcard .go{display:inline-block;margin-top:10px;font-weight:600;font-size:14px}.subcard a.go:hover{color:var(--red)}
+@media (max-width:640px){.brandband .wrap>span{padding:0 40px}}
