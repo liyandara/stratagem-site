@@ -323,3 +323,4 @@ footer a:focus-visible,.steps a:focus-visible,.carousel button:focus-visible{out
 @media (max-width:640px){.mpause{right:20px}}
 @media (prefers-reduced-motion:reduce){.mpause{display:none}}
 .subcard .go{display:inline-block;margin-top:10px;font-weight:600;font-size:14px}.subcard a.go:hover{color:var(--red)}
+@media (max-width:640px){.brandband .wrap>span{padding:0 40px}}
