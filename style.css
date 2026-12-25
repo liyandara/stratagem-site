@@ -310,3 +310,9 @@ footer a:focus-visible,.steps a:focus-visible,.carousel button:focus-visible{out
 .city em{font-size:10px}
 .showcase .carousel .dots{right:2px;top:4px}
 }
+
+/* five group brands: three cards, then two wider ones */
+.brands{grid-template-columns:repeat(6,1fr)}.brands>*{grid-column:span 2}.brands>:nth-child(n+4){grid-column:span 3}
+@media (max-width:1000px){.brands{grid-template-columns:1fr 1fr}.brands>*,.brands>:nth-child(n+4){grid-column:auto}.brands>:last-child:nth-child(odd){grid-column:1/-1}}
+@media (max-width:640px){.brands{grid-template-columns:1fr}}
+.subs>.ask:last-child:nth-child(7){grid-column:1/-1}
