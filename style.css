@@ -287,3 +287,26 @@ footer .wrap>div{max-width:100%}
 /* page not found, and old addresses that have moved */
 .moved{min-height:52vh;display:flex;align-items:center}.moved .wrap{width:100%}.moved h1{font-weight:600;font-size:clamp(28px,4vw,46px);line-height:1.15;margin:12px 0 14px}
 .brandband{scroll-margin-top:80px}
+
+/* accessibility and phone reading */
+.skip{position:absolute;left:12px;top:-60px;z-index:100;background:var(--ink);color:#fff;padding:12px 18px;border-radius:8px;font-weight:600;font-size:14px}.skip:focus{top:12px}
+a:focus-visible,button:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+footer a:focus-visible,.steps a:focus-visible,.carousel button:focus-visible{outline-color:#fff}
+.carousel .slide:focus-visible{outline-offset:-5px;outline-color:#fff}
+.brandcard h3{font-size:18px;font-weight:600;margin:8px 0 6px;white-space:nowrap;text-wrap:nowrap;letter-spacing:-.01em;overflow:hidden}
+.plat h3{font-size:19px;font-weight:600;margin:8px 0 8px}
+.carousel .dots,.showcase .carousel .dots{gap:0;align-items:center;right:12px;top:8px}
+.carousel .dot,.carousel .dot.on{width:24px;height:24px;background:none;display:grid;place-items:center}
+.carousel .dot:before{content:"";width:8px;height:8px;border-radius:4px;background:rgba(255,255,255,.6);transition:width .3s,background .3s}
+.carousel .dot.on:before{width:20px;background:#fff}
+.carousel .pause{width:26px;height:26px;margin-left:4px;border:0;border-radius:50%;background:rgba(18,18,18,.55);display:grid;place-items:center;cursor:pointer;padding:0}
+.carousel .pause svg{width:12px;height:12px;fill:#fff}.carousel .pause .pl,.carousel .pause.off .pa{display:none}.carousel .pause.off .pl{display:block}
+.carousel .bar i.hold{transition:none!important;width:0}
+.marquee:focus-within .mtrack{animation-play-state:paused}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.mtrack{animation:none!important}.mrow{overflow-x:auto}.reveal{transition:none}.node{animation-duration:.01s}}
+@media (max-width:640px){
+.others a{white-space:normal;text-wrap:balance;font-size:12.5px;line-height:1.35}
+.bases{flex-wrap:wrap;gap:8px 16px;font-size:13px}.bases i{font-size:10px}
+.city em{font-size:10px}
+.showcase .carousel .dots{right:2px;top:4px}
+}
