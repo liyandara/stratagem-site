@@ -340,3 +340,6 @@ section .subs.q4 p.just,section .subs.q4 p.full{text-align:left !important;text-
 
 /* STRATAGEM logo on the platform cards and above the food brands */
 .plogo{display:block;width:133px;height:auto;margin-bottom:20px}.flogo{display:block;width:334px;max-width:100%;height:auto;margin-top:36px}.flogo+.brands{margin-top:26px}
+
+/* Homepage card: title in place of the logo box */
+.tree .tt{font-size:20px;font-weight:600;line-height:1.25;margin:0 0 18px;text-align:left}.tree .tt:after{content:"";display:block;width:36px;height:3px;border-radius:2px;background:var(--red);margin-top:10px}@media (max-width:640px){.tree .tt{font-size:18px;margin-bottom:16px}}
