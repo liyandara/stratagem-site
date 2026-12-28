@@ -343,3 +343,6 @@ section .subs.q4 p.just,section .subs.q4 p.full{text-align:left !important;text-
 
 /* Homepage card: title in place of the logo box */
 .tree .tt{font-size:20px;font-weight:600;line-height:1.25;margin:0 0 18px;text-align:left}.tree .tt:after{content:"";display:block;width:36px;height:3px;border-radius:2px;background:var(--red);margin-top:10px}@media (max-width:640px){.tree .tt{font-size:18px;margin-bottom:16px}}
+
+/* Homepage offices: always on one line on a phone, sized from the text column (screen less 40px) */
+@media (max-width:640px){.bases{flex-wrap:nowrap;justify-content:flex-start;gap:clamp(6px,2.6vw,18px);font-size:min(14px,calc((100vw - 40px)*.0368))}.bases i{font-size:min(10.5px,calc((100vw - 40px)*.0265));letter-spacing:.05em;padding:3px clamp(4px,1.3vw,7px);margin-right:clamp(4px,1.4vw,8px)}}
