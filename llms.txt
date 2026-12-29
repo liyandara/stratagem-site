@@ -71,6 +71,7 @@ Updated 29 December 2026. This file says the same as the public pages of https:/
 - [Our Markets: Sri Lanka, Thailand, Oman, Malaysia, Maldives](https://www.stratagem.lk/our-markets.html)
 - [Privacy Notice](https://www.stratagem.lk/privacy.html)
 - [Terms of Use](https://www.stratagem.lk/terms.html)
+- [Fit & Fresh facts: menu prices, hours and address in Negombo](https://www.stratagem.lk/fit-and-fresh-negombo.html)
 - [All company facts on one page](https://www.stratagem.lk/data.html)
 - [Company facts as JSON](https://www.stratagem.lk/company.json)
 

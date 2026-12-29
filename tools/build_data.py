@@ -83,6 +83,7 @@ QA = [
 ]
 
 known = {u["url"] for u in units} | {u["division"] for u in units}
+UNLINKED = {SITE + "fit-and-fresh-negombo.html"}  # owner wants no page to link here: sitemap, llms.txt and company.json only
 pages = []
 for loc in re.findall(r"<loc>(.*?)</loc>", read("sitemap.xml")):
     if loc in known or loc in (SITE, SITE + "data.html"):
@@ -149,7 +150,7 @@ for u in units:
 B += ['</div><h2 id="brands">Brands we own</h2><div class="t">', table((f'<a href="{rel(u)}">{E(n)}</a>', E(d)) for n, d, u in BRANDS),
       '</div><h2 id="platforms">Platforms we run</h2><div class="t">', table((f'<a href="{rel(u)}">{E(n)}</a>', E(d)) for n, d, u in PLATFORMS),
       '</div><h2 id="more">More pages and data files</h2><div class="t"><ul>']
-B += [f'<li><a href="{rel(u)}">{E(t)}</a></li>' for t, u in pages]
+B += [f'<li><a href="{rel(u)}">{E(t)}</a></li>' for t, u in pages if u not in UNLINKED]
 B += ['<li><a href="company.json">company.json</a>: these facts, every service and the common questions of each unit</li><li><a href="llms.txt">llms.txt</a>: the same as plain text</li></ul></div></div></div></section>']
 
 # The frame (header, menu, footer) is taken from terms.html.
