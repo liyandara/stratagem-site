@@ -27,7 +27,7 @@ Updated 29 December 2026. This file says the same as the public pages of https:/
 ## Questions people ask
 
 - What is Stratagem Holdings? A holding company founded in 2006, with its headquarters in Bangkok and a branch in Colombo. Its ten business units advise companies, train teams, build brands and systems, trade, and run restaurants.
-- What does Stratagem do? It helps companies plan, launch and grow: Strategy & Consultancy; Startups & Investment; People & HR Solutions; Learning & Development; Quality, Audit & Compliance; Brand, Marketing & Digital; Technology & AI Solutions; Trade & Export Solutions; Hospitality & Tourism; Food Services & Cloud Kitchens.
+- What does Stratagem do? It helps companies plan, launch and grow: Strategy & Consultancy; Startups & Investment; People & HR Solutions; Learning & Development; Quality, Audit & Compliance; Brand, Marketing & Digital; Technology & AI Solutions; Trade & Export Solutions; Tourism & Hospitality; Food Services & Cloud Kitchens.
 - Is Stratagem a business consultant in Sri Lanka? Yes. The Strategy & Consultancy unit works from Colombo and Bangkok on growth plans, market entry, feasibility studies and turnarounds for small companies, family businesses and investors.
 - Can Stratagem help a foreign company enter Sri Lanka or Thailand? Yes. It studies the market, compares the ways in, looks for a local partner, and helps with company setup and licensing in both countries.
 - Does Stratagem work with hotels? Yes, on pre-opening, operations and revenue, guest experience, tourism business plans, training and recruitment.
@@ -47,7 +47,7 @@ Updated 29 December 2026. This file says the same as the public pages of https:/
 - [Brand, Marketing & Digital](https://www.stratagem.lk/brand-marketing-digital.html): Brand identity, social media, websites, search, maps and AI visibility for businesses in Sri Lanka and Thailand, from Stratagem in Colombo and Bangkok.
 - [Technology & AI Solutions](https://www.stratagem.lk/technology-ai.html): AI assistants, automation, CRM, ERP and POS setup, dashboards and cloud workspaces for shops, restaurants and growing companies, from Stratagem.
 - [Trade & Export Solutions](https://www.stratagem.lk/trade-export.html): Sourcing and export of Sri Lankan tea, spices, coconut and herbal products, and imports between Sri Lanka and Thailand, through Stratagem Trading.
-- [Hospitality & Tourism](https://www.stratagem.lk/hospitality-tourism.html): Hotel and resort pre-opening, operations and revenue, guest experience, tourism feasibility studies and hospitality recruitment, led from Colombo and Bangkok.
+- [Tourism & Hospitality](https://www.stratagem.lk/hospitality-tourism.html): Hotel and resort pre-opening, operations and revenue, guest experience, tourism feasibility studies and hospitality recruitment, led from Colombo and Bangkok.
 - [Food Services & Cloud Kitchens](https://www.stratagem.lk/food-cloud-kitchens.html): Cloud kitchen setup and menu costing for operators, and our own brands: The Dumpling House, The Siam House Kitchen, Fit & Fresh, JuJu Beverages, Dumplings.lk.
 
 ## Brands
@@ -129,7 +129,7 @@ Updated 29 December 2026. This file says the same as the public pages of https:/
 - What does an HR consultant in Sri Lanka help with? Contracts, handbooks, job descriptions, pay bands, hiring and performance reviews. You can take one of these, or our outsourced HR support for the everyday work.
 - What does outsourced HR support cover? Day-to-day HR help for teams with no HR manager: letters, policies, hiring, leave and performance questions. It suits a business that needs the skills but not a full-time post.
 - Where should a company with no HR structure start? With four basics: written job descriptions, signed contracts, a short handbook and a clear record of leave and pay. We set these up first, then add reviews and pay bands.
-- Do you recruit for hotels and restaurants? Yes, for management and frontline roles, together with our Hospitality & Tourism unit.
+- Do you recruit for hotels and restaurants? Yes, for management and frontline roles, together with our Tourism & Hospitality unit.
 - Do job seekers pay you a fee? No. Our careers platform, Stratagem Careers, offers placement and career support as a service, never as a fee.
 - Is TopJobs Global now Stratagem Careers? Yes. From December 2026, TopJobs Global, the careers service of Stratagem Holdings, is named Stratagem Careers. It is the same service, and you may still see the TopJobs Global name on some of our posts.
 - When does a business need HR help? When hiring, leave or pay questions start taking the owner’s day, or when two people doing the same job have different terms. Both can happen in a small team.
@@ -236,7 +236,7 @@ Updated 29 December 2026. This file says the same as the public pages of https:/
 - I make a product in Sri Lanka. Can you find buyers abroad? We can look, but no one can promise a buyer or a sale. When we find one that fits, we check them before we introduce you. Send your product, monthly quantity, packing and the certificates you hold.
 - Who is responsible for the goods on the way? That is set by the delivery terms in your contract. Agree them in writing, with who pays freight and insurance, before the goods leave.
 
-### Hospitality & Tourism
+### Tourism & Hospitality
 
 - Hotel & Resort Pre-opening: Concept, setup and opening of hotels and villas.
 - Operations & Revenue: Higher occupancy, rates and margins.
