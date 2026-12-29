@@ -1,0 +1,121 @@
+sheet,place,dish,file
+wa-01,0,Latte,latte.jpg
+wa-01,1,Mocha,mocha.jpg
+wa-01,2,Americano,americano.jpg
+wa-01,3,Cardamom Tea,cardamom-tea.jpg
+wa-01,4,Hot Chocolate,hot-chocolate.jpg
+wa-01,5,Hot Salak,hot-salak.jpg
+wa-01,6,Iced Cappuccino,iced-cappuccino.jpg
+wa-01,7,Iced Latte,iced-latte.jpg
+wa-01,8,Iced Mocha,iced-mocha.jpg
+wa-01,9,Iced Americano,iced-americano.jpg
+wa-02,0,Salak Iced Tea,salak-iced-tea.jpg
+wa-02,1,Cha-Ron,cha-ron.jpg
+wa-02,2,Cafe Dum,cafe-dum.jpg
+wa-02,3,Hot Milo,hot-milo.jpg
+wa-02,4,Cappuccino,cappuccino.jpg
+wa-02,5,Cafe Yen,cafe-yen.jpg
+wa-02,6,O-liang,o-liang.jpg
+wa-02,7,Cha Yen,cha-yen.jpg
+wa-02,8,Nom Yen,nom-yen.jpg
+wa-02,9,Cha Manao,cha-manao.jpg
+wa-03,0,Cold Milo,cold-milo.jpg
+wa-03,1,Veggie Dumplings,veggie-dumplings.jpg
+wa-03,2,Chicken Dumplings,chicken-dumplings.jpg
+wa-03,3,Spicy Chicken Dumplings,spicy-chicken-dumplings.jpg
+wa-03,4,Crispy Chicken Dumplings,crispy-chicken-dumplings.jpg
+wa-03,5,Prawn Dumplings,prawn-dumplings.jpg
+wa-03,6,Mixed Dumpling Platter,mixed-dumpling-platter.jpg
+wa-03,7,Veggie Dumpling Rice Bowl,veggie-dumpling-rice-bowl.jpg
+wa-03,8,Chicken Dumpling Rice Bowl,chicken-dumpling-rice-bowl.jpg
+wa-03,9,Spicy Chicken Dumpling Rice Bowl,spicy-chicken-dumpling-rice-bowl.jpg
+wa-04,0,Prawn Dumpling Rice Bowl,prawn-dumpling-rice-bowl.jpg
+wa-04,1,Veggie Dumpling Kottu,veggie-dumpling-kottu.jpg
+wa-04,2,Chicken Dumpling Kottu,chicken-dumpling-kottu.jpg
+wa-04,3,Spicy Chicken Dumpling Kottu,spicy-chicken-dumpling-kottu.jpg
+wa-04,4,Prawn Dumpling Kottu,prawn-dumpling-kottu.jpg
+wa-04,5,Veggie Dumpling Noodle Bowl,veggie-dumpling-noodle-bowl.jpg
+wa-04,6,Chicken Dumpling Noodle Bowl,chicken-dumpling-noodle-bowl.jpg
+wa-04,7,Spicy Chicken Dumpling Noodle Bowl,spicy-chicken-dumpling-noodle-bowl.jpg
+wa-04,8,Prawn Dumpling Noodle Bowl,prawn-dumpling-noodle-bowl.jpg
+wa-04,9,Teriyaki Dumpling Noodle Bowl,teriyaki-dumpling-noodle-bowl.jpg
+wa-05,0,Yakisoba Dumpling Noodle Bowl,yakisoba-dumpling-noodle-bowl.jpg
+wa-05,1,Veggie Dumpling Soup,veggie-dumpling-soup.jpg
+wa-05,2,Chicken Dumpling Soup,chicken-dumpling-soup.jpg
+wa-05,3,Spicy Chicken Dumpling Soup,spicy-chicken-dumpling-soup.jpg
+wa-05,4,Prawn Dumpling Soup,prawn-dumpling-soup.jpg
+wa-05,5,Veggie Thai Pad Krapow,veggie-thai-pad-krapow.jpg
+wa-05,6,Chicken Thai Pad Krapow,chicken-thai-pad-krapow.jpg
+wa-05,7,Seafood Thai Pad Krapow,seafood-thai-pad-krapow.jpg
+wa-05,8,Chicken Rice Porridge,chicken-rice-porridge.jpg
+wa-05,9,Seafood Rice Porridge,seafood-rice-porridge.jpg
+wa-06,0,Chicken Dumpling Porridge,chicken-dumpling-porridge.jpg
+wa-06,1,Seafood Dumpling Porridge,seafood-dumpling-porridge.jpg
+wa-06,2,Veggie Curry Noodles,veggie-curry-noodles.jpg
+wa-06,3,Egg Curry Noodles,egg-curry-noodles.jpg
+wa-06,4,Chicken Curry Noodles,chicken-curry-noodles.jpg
+wa-06,5,Seafood Curry Noodles,seafood-curry-noodles.jpg
+wa-06,6,Veggie Fried Noodles,veggie-fried-noodles.jpg
+wa-06,7,Egg Fried Noodles,egg-fried-noodles.jpg
+wa-06,8,Chicken Fried Noodles,chicken-fried-noodles.jpg
+wa-06,9,Seafood Fried Noodles,seafood-fried-noodles.jpg
+wa-07,0,Veggie Soup Noodles,veggie-soup-noodles.jpg
+wa-07,1,Egg Soup Noodles,egg-soup-noodles.jpg
+wa-07,2,Chicken Soup Noodles,chicken-soup-noodles.jpg
+wa-07,3,Seafood Soup Noodles,seafood-soup-noodles.jpg
+wa-07,4,Veggie Wet Fried Rice,veggie-wet-fried-rice.jpg
+wa-07,5,Egg Wet Fried Rice,egg-wet-fried-rice.jpg
+wa-07,6,Chicken Wet Fried Rice,chicken-wet-fried-rice.jpg
+wa-07,7,Seafood Wet Fried Rice,seafood-wet-fried-rice.jpg
+wa-07,8,Veggie Clear Soup,veggie-clear-soup.jpg
+wa-07,9,Egg Drop Soup,egg-drop-soup.jpg
+wa-08,0,Chicken Clear Soup,chicken-clear-soup.jpg
+wa-08,1,Seafood Clear Soup,seafood-clear-soup.jpg
+wa-08,2,Yum Kai Dao,yum-kai-dao.jpg
+wa-08,3,Som Tam,som-tam.jpg
+wa-08,4,Larb Gai,larb-gai.jpg
+wa-08,5,Yum Tuna,yum-tuna.jpg
+wa-08,6,Yum Woon Sen Gai,yum-woon-sen-gai.jpg
+wa-08,7,Yum Woon Sen Talay,yum-woon-sen-talay.jpg
+wa-08,8,Tom Yum Gai,tom-yum-gai.jpg
+wa-08,9,Tom Yum Talay,tom-yum-talay.jpg
+wa-09,0,Tom Kha Gai,tom-kha-gai.jpg
+wa-09,1,Tom Kha Talay,tom-kha-talay.jpg
+wa-09,2,Kaeng Chued Gai,kaeng-chued-gai.jpg
+wa-09,3,Kaeng Chued Talay,kaeng-chued-talay.jpg
+wa-09,4,Ho Mok Talay,ho-mok-talay.jpg
+wa-09,5,Ho Mok Gai,ho-mok-gai.jpg
+wa-09,6,Pad Woon Sen Gai,pad-woon-sen-gai.jpg
+wa-09,7,Pad Woon Sen Talay,pad-woon-sen-talay.jpg
+wa-09,8,Pad Dok Hom Talay,pad-dok-hom-talay.jpg
+wa-09,9,Pad Dok Hom Gai,pad-dok-hom-gai.jpg
+wa-10,0,Khao Kai Jeow,khao-kai-jeow.jpg
+wa-10,1,Khao Pad Gai,khao-pad-gai.jpg
+wa-10,2,Khao Pad Talay,khao-pad-talay.jpg
+wa-10,3,Gai Palo,gai-palo.jpg
+wa-10,4,Kai Palo,kai-palo.jpg
+wa-10,5,Green Curry Fried Rice Gai,green-curry-fried-rice-gai.jpg
+wa-10,6,Red Curry Gai,red-curry-gai.jpg
+wa-10,7,Yellow Curry Gai,yellow-curry-gai.jpg
+wa-10,8,Green Curry Gai,green-curry-gai.jpg
+wa-10,9,Masaman Curry Gai,masaman-curry-gai.jpg
+wa-11,0,Red Curry Talay,red-curry-talay.jpg
+wa-11,1,Yellow Curry Talay,yellow-curry-talay.jpg
+wa-11,2,Green Curry Talay,green-curry-talay.jpg
+wa-11,3,Masaman Curry Talay,masaman-curry-talay.jpg
+wa-11,4,Red Curry Paneer,red-curry-paneer.jpg
+wa-11,5,Pad Thai Gai,pad-thai-gai.jpg
+wa-11,6,Pad Thai Talay,pad-thai-talay.jpg
+wa-11,7,Pad See Ew Gai,pad-see-ew-gai.jpg
+wa-11,8,Pad See Ew Talay,pad-see-ew-talay.jpg
+wa-11,9,Khao Soi Gai,khao-soi-gai.jpg
+wa-12,0,Khao Soi Talay,khao-soi-talay.jpg
+wa-12,1,Tom Yum Noodle Soup Gai,tom-yum-noodle-soup-gai.jpg
+wa-12,2,Tom Yum Noodle Soup Talay,tom-yum-noodle-soup-talay.jpg
+wa-12,3,Veggie DIY Dumplings,veggie-diy-dumplings.jpg
+wa-12,4,Chicken DIY Dumplings,chicken-diy-dumplings.jpg
+wa-12,5,Spicy Chicken DIY Dumplings,spicy-chicken-diy-dumplings.jpg
+wa-12,6,Prawn DIY Dumplings,prawn-diy-dumplings.jpg
+wa-12,7,Espresso,espresso.jpg
+wa-12,8,Iced Chocolate,iced-chocolate.jpg
+wa-12,9,Ceylon Black Tea,ceylon-black-tea.jpg
