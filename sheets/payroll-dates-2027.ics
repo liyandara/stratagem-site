@@ -1,0 +1,247 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Stratagem Holdings//Payroll dates 2027//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Payroll dates Sri Lanka 2027
+BEGIN:VEVENT
+UID:202701-apit@stratagem.lk
+DTSTAMP:20261230T150000Z
+DTSTART;VALUE=DATE:20270114
+SUMMARY:APIT for December pay due
+DESCRIPTION:Sri Lanka. Check the official holiday list too\, as Poya days can
+  move by a day. General information\, not legal advice.
+URL:https://www.stratagem.lk/people-hr.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:202701-epf-etf@stratagem.lk
+DTSTAMP:20261230T150000Z
+DTSTART;VALUE=DATE:20270129
+SUMMARY:EPF and ETF for December pay due
+DESCRIPTION:Sri Lanka. Check the official holiday list too\, as Poya days can
+  move by a day. General information\, not legal advice.
+URL:https://www.stratagem.lk/people-hr.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:202702-apit@stratagem.lk
+DTSTAMP:20261230T150000Z
+DTSTART;VALUE=DATE:20270215
+SUMMARY:APIT for January pay due
+DESCRIPTION:Sri Lanka. Check the official holiday list too\, as Poya days can
+  move by a day. General information\, not legal advice.
+URL:https://www.stratagem.lk/people-hr.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:202702-epf-etf@stratagem.lk
+DTSTAMP:20261230T150000Z
+DTSTART;VALUE=DATE:20270226
+SUMMARY:EPF and ETF for January pay due
+DESCRIPTION:Sri Lanka. Check the official holiday list too\, as Poya days can
+  move by a day. General information\, not legal advice.
+URL:https://www.stratagem.lk/people-hr.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:202703-apit@stratagem.lk
+DTSTAMP:20261230T150000Z
+DTSTART;VALUE=DATE:20270315
+SUMMARY:APIT for February pay due
+DESCRIPTION:Sri Lanka. Check the official holiday list too\, as Poya days can
+  move by a day. General information\, not legal advice.
+URL:https://www.stratagem.lk/people-hr.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:202703-epf-etf@stratagem.lk
+DTSTAMP:20261230T150000Z
+DTSTART;VALUE=DATE:20270331
+SUMMARY:EPF and ETF for February pay due
+DESCRIPTION:Sri Lanka. Check the official holiday list too\, as Poya days can
+  move by a day. General information\, not legal advice.
+URL:https://www.stratagem.lk/people-hr.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:202704-apit@stratagem.lk
+DTSTAMP:20261230T150000Z
+DTSTART;VALUE=DATE:20270415
+SUMMARY:APIT for March pay due
+DESCRIPTION:Sri Lanka. Check the official holiday list too\, as Poya days can
+  move by a day. General information\, not legal advice.
+URL:https://www.stratagem.lk/people-hr.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:202704-epf-etf@stratagem.lk
+DTSTAMP:20261230T150000Z
+DTSTART;VALUE=DATE:20270430
+SUMMARY:EPF and ETF for March pay due
+DESCRIPTION:Sri Lanka. Check the official holiday list too\, as Poya days can
+  move by a day. General information\, not legal advice.
+URL:https://www.stratagem.lk/people-hr.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:202705-apit@stratagem.lk
+DTSTAMP:20261230T150000Z
+DTSTART;VALUE=DATE:20270514
+SUMMARY:APIT for April pay due
+DESCRIPTION:Sri Lanka. Check the official holiday list too\, as Poya days can
+  move by a day. General information\, not legal advice.
+URL:https://www.stratagem.lk/people-hr.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:202705-epf-etf@stratagem.lk
+DTSTAMP:20261230T150000Z
+DTSTART;VALUE=DATE:20270531
+SUMMARY:EPF and ETF for April pay due
+DESCRIPTION:Sri Lanka. Check the official holiday list too\, as Poya days can
+  move by a day. General information\, not legal advice.
+URL:https://www.stratagem.lk/people-hr.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:202706-apit@stratagem.lk
+DTSTAMP:20261230T150000Z
+DTSTART;VALUE=DATE:20270615
+SUMMARY:APIT for May pay due
+DESCRIPTION:Sri Lanka. Check the official holiday list too\, as Poya days can
+  move by a day. General information\, not legal advice.
+URL:https://www.stratagem.lk/people-hr.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:202706-epf-etf@stratagem.lk
+DTSTAMP:20261230T150000Z
+DTSTART;VALUE=DATE:20270630
+SUMMARY:EPF and ETF for May pay due
+DESCRIPTION:Sri Lanka. Check the official holiday list too\, as Poya days can
+  move by a day. General information\, not legal advice.
+URL:https://www.stratagem.lk/people-hr.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:202707-apit@stratagem.lk
+DTSTAMP:20261230T150000Z
+DTSTART;VALUE=DATE:20270715
+SUMMARY:APIT for June pay due
+DESCRIPTION:Sri Lanka. Check the official holiday list too\, as Poya days can
+  move by a day. General information\, not legal advice.
+URL:https://www.stratagem.lk/people-hr.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:202707-epf-etf@stratagem.lk
+DTSTAMP:20261230T150000Z
+DTSTART;VALUE=DATE:20270730
+SUMMARY:EPF and ETF for June pay due
+DESCRIPTION:Sri Lanka. Check the official holiday list too\, as Poya days can
+  move by a day. General information\, not legal advice.
+URL:https://www.stratagem.lk/people-hr.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:202708-apit@stratagem.lk
+DTSTAMP:20261230T150000Z
+DTSTART;VALUE=DATE:20270813
+SUMMARY:APIT for July pay due
+DESCRIPTION:Sri Lanka. Check the official holiday list too\, as Poya days can
+  move by a day. General information\, not legal advice.
+URL:https://www.stratagem.lk/people-hr.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:202708-epf-etf@stratagem.lk
+DTSTAMP:20261230T150000Z
+DTSTART;VALUE=DATE:20270831
+SUMMARY:EPF and ETF for July pay due
+DESCRIPTION:Sri Lanka. Check the official holiday list too\, as Poya days can
+  move by a day. General information\, not legal advice.
+URL:https://www.stratagem.lk/people-hr.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:202709-apit@stratagem.lk
+DTSTAMP:20261230T150000Z
+DTSTART;VALUE=DATE:20270914
+SUMMARY:APIT for August pay due
+DESCRIPTION:Sri Lanka. Check the official holiday list too\, as Poya days can
+  move by a day. General information\, not legal advice.
+URL:https://www.stratagem.lk/people-hr.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:202709-epf-etf@stratagem.lk
+DTSTAMP:20261230T150000Z
+DTSTART;VALUE=DATE:20270930
+SUMMARY:EPF and ETF for August pay due
+DESCRIPTION:Sri Lanka. Check the official holiday list too\, as Poya days can
+  move by a day. General information\, not legal advice.
+URL:https://www.stratagem.lk/people-hr.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:202710-apit@stratagem.lk
+DTSTAMP:20261230T150000Z
+DTSTART;VALUE=DATE:20271014
+SUMMARY:APIT for September pay due
+DESCRIPTION:Sri Lanka. Check the official holiday list too\, as Poya days can
+  move by a day. General information\, not legal advice.
+URL:https://www.stratagem.lk/people-hr.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:202710-epf-etf@stratagem.lk
+DTSTAMP:20261230T150000Z
+DTSTART;VALUE=DATE:20271029
+SUMMARY:EPF and ETF for September pay due
+DESCRIPTION:Sri Lanka. Check the official holiday list too\, as Poya days can
+  move by a day. General information\, not legal advice.
+URL:https://www.stratagem.lk/people-hr.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:202711-apit@stratagem.lk
+DTSTAMP:20261230T150000Z
+DTSTART;VALUE=DATE:20271115
+SUMMARY:APIT for October pay due
+DESCRIPTION:Sri Lanka. Check the official holiday list too\, as Poya days can
+  move by a day. General information\, not legal advice.
+URL:https://www.stratagem.lk/people-hr.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:202711-epf-etf@stratagem.lk
+DTSTAMP:20261230T150000Z
+DTSTART;VALUE=DATE:20271130
+SUMMARY:EPF and ETF for October pay due
+DESCRIPTION:Sri Lanka. Check the official holiday list too\, as Poya days can
+  move by a day. General information\, not legal advice.
+URL:https://www.stratagem.lk/people-hr.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:202712-apit@stratagem.lk
+DTSTAMP:20261230T150000Z
+DTSTART;VALUE=DATE:20271215
+SUMMARY:APIT for November pay due
+DESCRIPTION:Sri Lanka. Check the official holiday list too\, as Poya days can
+  move by a day. General information\, not legal advice.
+URL:https://www.stratagem.lk/people-hr.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:202712-epf-etf@stratagem.lk
+DTSTAMP:20261230T150000Z
+DTSTART;VALUE=DATE:20271231
+SUMMARY:EPF and ETF for November pay due
+DESCRIPTION:Sri Lanka. Check the official holiday list too\, as Poya days can
+  move by a day. General information\, not legal advice.
+URL:https://www.stratagem.lk/people-hr.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
