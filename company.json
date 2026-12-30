@@ -1,6 +1,6 @@
 {
  "name": "Stratagem Holdings, company facts",
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "url": "https://www.stratagem.lk/data.html",
  "facts": {
   "Name": "Stratagem Holdings",
@@ -262,11 +262,11 @@
     },
     {
      "question": "Do job seekers pay you a fee?",
-     "answer": "No. Our careers platform, Stratagem Careers, offers placement and career support as a service, never as a fee."
+     "answer": "No. Our careers platform, Stratagem HR Solutions, offers placement and career support as a service, never as a fee."
     },
     {
-     "question": "Is TopJobs Global now Stratagem Careers?",
-     "answer": "Yes. From December 2026, TopJobs Global, the careers service of Stratagem Holdings, is named Stratagem Careers. It is the same service, and you may still see the TopJobs Global name on some of our posts."
+     "question": "Are TopJobs Global and Stratagem Careers now Stratagem HR Solutions?",
+     "answer": "Yes. From December 2026, TopJobs Global, the careers service of Stratagem Holdings, which was also named Stratagem Careers for a short time, is named Stratagem HR Solutions. It is the same service, and you may still see the earlier names on some of our pages and posts."
     },
     {
      "question": "When does a business need HR help?",
@@ -815,8 +815,8 @@
    "url": "https://www.linkedin.com/company/stratagemholdings/"
   },
   {
-   "name": "Stratagem Careers",
-   "description": "Placement and career support. Job seekers pay no fee. Named TopJobs Global until December 2026.",
+   "name": "Stratagem HR Solutions",
+   "description": "Placement and career support. Job seekers pay no fee. Formerly named TopJobs Global and Stratagem Careers.",
    "url": "https://www.linkedin.com/company/topjobs-global/"
   },
   {

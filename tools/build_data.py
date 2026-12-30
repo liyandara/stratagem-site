@@ -63,7 +63,7 @@ BRANDS = [
 ]
 PLATFORMS = [
     ("Hotelier Global", "A community for hoteliers to share knowledge and opportunities.", "https://www.linkedin.com/company/stratagemholdings/"),
-    ("Stratagem Careers", "Placement and career support. Job seekers pay no fee. Named TopJobs Global until December 2026.", "https://www.linkedin.com/company/topjobs-global/"),
+    ("Stratagem HR Solutions", "Placement and career support. Job seekers pay no fee. Formerly named TopJobs Global and Stratagem Careers.", "https://www.linkedin.com/company/topjobs-global/"),
     ("#StaySavvy", "A weekly newsletter on business and hospitality.", "https://www.linkedin.com/newsletters/staysavvy-7050441490686218240/"),
     ("Stratagem Trading", "The group's trading arm for import, export and sourcing.", "https://www.linkedin.com/company/stratagem-trading/"),
 ]
