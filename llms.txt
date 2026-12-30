@@ -68,7 +68,7 @@ Updated 30 December 2026. This file says the same as the public pages of https:/
 ## Pages and data
 
 - [Our Ten Divisions](https://www.stratagem.lk/our-divisions.html)
-- [Our Markets: Sri Lanka, Thailand, Oman, Malaysia, Maldives](https://www.stratagem.lk/our-markets.html)
+- [Sri Lanka, Thailand, Oman, Malaysia, Maldives](https://www.stratagem.lk/our-markets.html)
 - [Privacy Notice](https://www.stratagem.lk/privacy.html)
 - [Terms of Use](https://www.stratagem.lk/terms.html)
 - [Fit & Fresh facts: menu prices, hours and address in Negombo](https://www.stratagem.lk/fit-and-fresh-negombo.html)
@@ -85,8 +85,9 @@ Updated 30 December 2026. This file says the same as the public pages of https:/
 - [Business Consultants in Sri Lanka](https://www.stratagem.lk/sri-lanka.html)
 - [Pre-Opening and Team Training for Maldives Resorts](https://www.stratagem.lk/maldives.html)
 - [Malaysia Market Entry and Franchise Preparation](https://www.stratagem.lk/malaysia.html)
-- [Business Consultants in Bangkok for Market Entry and Trade](https://www.stratagem.lk/thailand.html)
+- [Market Entry and Trade Consultants in Bangkok](https://www.stratagem.lk/thailand.html)
 - [Management Consultants in Muscat, Oman](https://www.stratagem.lk/oman.html)
+- [Shehan Rajith Liyandara, Founder and CEO](https://www.stratagem.lk/shehan-liyandara.html)
 - [All company facts on one page](https://www.stratagem.lk/data.html)
 - [Company facts as JSON](https://www.stratagem.lk/company.json)
 
@@ -152,6 +153,10 @@ Updated 30 December 2026. This file says the same as the public pages of https:/
 - Can you work with the contracts and handbook we have? Yes. We read them first and keep what works. A labour lawyer should check the final contract wording.
 - How do you set fair pay? We write down what each job does, group the jobs into levels, then set a range for each level. People can then see why pay differs.
 - How do you start with performance reviews? With three to five clear goals for each job and one short talk every few months. The form comes last.
+- When are EPF and ETF due in Sri Lanka? By the last working day of the following month. The employer pays 12% to EPF and 3% to ETF, and the employee pays 8% to EPF. Paying late costs a surcharge, from 5% in the first ten days to 50% after a year.
+- Must ETF be paid online? Yes, if you have 15 or more employees. Since the July 2026 contribution, cash, cheques and paper returns are no longer taken from them. Smaller employers may pay online too.
+- When must a new employer register with EPF? Within 14 days of hiring the first employee. The form goes to the nearest labour office.
+- Who gets gratuity in Sri Lanka? A person with five completed years, if the employer had 15 or more workers on any day in the last twelve months. For someone paid by the month it is half a month's pay for each completed year, due within 30 days of leaving. A labour tribunal can also order it from a smaller employer.
 
 ### Learning & Development
 
@@ -250,6 +255,8 @@ Updated 30 December 2026. This file says the same as the public pages of https:/
 - Which papers will my shipment need? It depends on the product and the country. Food often needs a certificate of origin and a plant health certificate. Your customs broker confirms the list for your market.
 - I make a product in Sri Lanka. Can you find buyers abroad? We can look, but no one can promise a buyer or a sale. When we find one that fits, we check them before we introduce you. Send your product, monthly quantity, packing and the certificates you hold.
 - Who is responsible for the goods on the way? That is set by the delivery terms in your contract. Agree them in writing, with who pays freight and insurance, before the goods leave.
+- What must a tea exporter in Sri Lanka have? Registration with the Sri Lanka Tea Board. For that a company needs a business registration, a registered warehouse, a qualified tea taster with a tasting place, and capital of at least one million rupees. The Board also inspects shipments before they leave.
+- Who issues the plant health certificate for spices? The National Plant Quarantine Service. The exporter registers, applies and agrees a day for the inspection. Some countries also ask for tests or treatment, so tell us the destination first.
 
 ### Tourism & Hospitality
 
